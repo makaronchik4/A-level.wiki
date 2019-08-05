@@ -1,0 +1,5 @@
+1. [Что такое API?](https://github.com/makaronchik4/A-level/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-API%3F)
+1. [REST](https://github.com/makaronchik4/A-level/wiki/REST)
+1. [SOAP](https://github.com/makaronchik4/A-level/wiki/SOAP)
+1. [HTTP методы](https://github.com/makaronchik4/A-level/wiki/HTTP-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B)
+1. [Postman как утилита для API testing](https://github.com/makaronchik4/A-level/wiki/Postman-%D0%BA%D0%B0%D0%BA-%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D0%B0-%D0%B4%D0%BB%D1%8F-api-testing)
